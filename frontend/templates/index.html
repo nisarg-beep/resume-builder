@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder</title>
+
+    <link rel="stylesheet" href="/static/css/main.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Resume Builder</h1>
+
+        <form id="resume-form">
+
+            <input
+                type="text"
+                name="full_name"
+                placeholder="Full Name"
+                required
+            >
+            <span class="error-msg"></span>
+            <input
+                type="email"
+                name="email"
+                placeholder="Email"
+                required
+            >
+            <span class="error-msg"></span>
+            <input
+                type="text"
+                name="phone"
+                placeholder="Phone Number"
+                required
+            >
+            <span class="error-msg"></span>
+            <input
+                type="text"
+                name="location"
+                placeholder="Location"
+                required
+            >
+            <span class="error-msg"></span>
+            <textarea
+                name="education"
+                placeholder="Education"
+                required
+            ></textarea>
+            <span class="error-msg"></span>
+            <textarea
+                name="skills"
+                placeholder="Skills (comma separated)"
+                required
+            ></textarea>
+            <span class="error-msg"></span>
+
+            <textarea
+                name="experience"
+                placeholder="Experience"
+                required
+            ></textarea>
+            <span class="error-msg"></span>
+
+            <textarea
+                name="projects"
+                placeholder="Projects"
+                required
+            ></textarea>
+            <span class="error-msg"></span>
+
+            <select name="template_name" required>
+                <option value="modern">Modern</option>
+                <option value="professional">Professional</option>
+                <option value="minimal">Minimal</option>
+            </select>
+
+            <button type="submit">
+                Generate Resume
+            </button>
+
+        </form>
+
+    </div>
+    <div id="loading-overlay" class="hidden">
+        <div class="loader-card">
+            <h2>Generating Your Resume...</h2>
+            <p>Please wait while we build your resume.</p>
+        </div>
+    </div>
+    <script src="/static/js/form.js?v=2"></script>
+    
+</body>
+</html>

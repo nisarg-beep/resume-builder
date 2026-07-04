@@ -1,0 +1,41 @@
+<div class="resume professional">
+
+    <h1>{{ full_name }}</h1>
+
+    <p>
+        {{ email }} |
+        {{ phone }} |
+        {{ location }}
+    </p>
+
+    <section>
+        <h2>Summary</h2>
+        <p>{{ summary }}</p>
+    </section>
+
+    <section>
+        <h2>Skills</h2>
+
+        <ul>
+            {% for skill in skills %}
+            <li>{{ skill }}</li>
+            {% endfor %}
+        </ul>
+    </section>
+
+    <section>
+        <h2>Experience</h2>
+        <p>{{ experience }}</p>
+    </section>
+
+    <section>
+        <h2>Projects</h2>
+        <p>{{ projects }}</p>
+    </section>
+
+    <section>
+        <h2>Education</h2>
+        <p>{{ education }}</p>
+    </section>
+
+</div>

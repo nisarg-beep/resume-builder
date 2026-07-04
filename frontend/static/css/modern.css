@@ -1,0 +1,15 @@
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+}
+
+.resume h1 {
+    color: #2563eb;
+}
+
+.resume h2 {
+    color: #2563eb;
+    margin-top: 20px;
+}

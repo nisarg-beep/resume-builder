@@ -1,0 +1,11 @@
+.resume {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 40px;
+}
+
+.resume h1,
+.resume h2 {
+    font-weight: normal;
+}
